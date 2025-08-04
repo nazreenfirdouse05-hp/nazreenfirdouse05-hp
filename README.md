@@ -1,16 +1,12 @@
-## Hi there 👋
+👋 Hi, I’m @Nazreen Firdouse
 
-<!--
-**nazreenfirdouse05-hp/nazreenfirdouse05-hp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 👀 I’m interested in Web Development & Designing
+- 🌱 I’m currently pursuing M.Sc Information Technology
+- 💡 I’m currently interested in web developing
+- 😄 Pronouns: She/Her
+- ⚡ Personal Motto: ✨ Be a mess, not a masterpiece — progress over perfection!
+                      🌱 Learning never stops.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 Connect with me
+- 📧 Email: nazreenfirdouse05@gmail.com
+- 🌐 Portfolio: [link to your GitHub Pages or website]
