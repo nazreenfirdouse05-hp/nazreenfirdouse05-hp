@@ -9,4 +9,4 @@
 
 🔗 Connect with me
 - 📧 Email: nazreenfirdouse05@gmail.com
-- 🌐 Portfolio: [link to your GitHub Pages or website]
+- 🌐 Portfolio: 
